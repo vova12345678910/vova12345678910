@@ -14,8 +14,9 @@ Try a broken input, fix it and rerun the check in your browser. [Game string exa
 
 ## Sample reports
 
-Inspect the HTML output from the included fixtures before choosing a tool.
+These fixtures show what each tool reports before you run it on your own files.
 
+- Game localization · See the missing pause label and mismatched score placeholder in the [JSON findings](https://locale-proof-game-localization.peakedart9.chatgpt.site/sample-report.json) or [JUnit XML](https://locale-proof-game-localization.peakedart9.chatgpt.site/sample-junit.xml).
 - [Redirect chains and cycles](https://developer-release-checks.peakedart9.chatgpt.site/samples/redirect-example.html)
 - [Paired evaluation results](https://developer-release-checks.peakedart9.chatgpt.site/samples/eval-example.html)
 - [Batch request reconciliation](https://developer-release-checks.peakedart9.chatgpt.site/samples/batch-example.html)
