@@ -11,3 +11,12 @@ We build small release checks for five decisions teams make before shipping. Sta
 | A Shopify product CSV overwrite | [Check a product CSV before import](https://github.com/vova12345678910/variant-shift-shopify-csv) | [Try the Variant Shift comparison](https://developer-release-checks.peakedart9.chatgpt.site/variant-shift/) to see which option values changed. |
 
 Try a broken input, fix it and rerun the check in your browser. [Game string examples](https://locale-proof-game-localization.peakedart9.chatgpt.site/) · [Redirect example](https://developer-release-checks.peakedart9.chatgpt.site/#redirect) · [Evaluation example](https://developer-release-checks.peakedart9.chatgpt.site/#eval) · [Batch results example](https://developer-release-checks.peakedart9.chatgpt.site/batch-return/)
+
+## Sample reports
+
+Inspect the HTML output from the included fixtures before choosing a tool.
+
+- [Redirect chains and cycles](https://developer-release-checks.peakedart9.chatgpt.site/samples/redirect-example.html)
+- [Paired evaluation results](https://developer-release-checks.peakedart9.chatgpt.site/samples/eval-example.html)
+- [Batch request reconciliation](https://developer-release-checks.peakedart9.chatgpt.site/samples/batch-example.html)
+- [Shopify variant changes](https://developer-release-checks.peakedart9.chatgpt.site/samples/variant-example.html)
