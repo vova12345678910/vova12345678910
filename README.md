@@ -1,5 +1,7 @@
 # Developer QA Studio
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-12654c.svg)](https://github.com/vova12345678910/vova12345678910/blob/main/LICENSE)
+
 We build small release checks for five decisions teams make before shipping. Start with one input or comparison in GitHub Actions. Use the paid offline edition when you need batch checks or a report to share.
 
 | Before you ship | Free diagnostic | Paid edition |
